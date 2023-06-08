@@ -1,0 +1,1 @@
+To add boxart to the game, use skraper UI and the type of boxart in simple menu is 250x314, roms folder/media
