@@ -1,0 +1,1 @@
+add new theme, to the follow directory .simplemenu\themes\
