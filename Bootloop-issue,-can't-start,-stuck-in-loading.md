@@ -1,0 +1,1 @@
+Put your sd card to compute, goto .simplemenu find and delete last.sav
